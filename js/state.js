@@ -1,6 +1,6 @@
 import { SITES, SITE_STORAGE_KEY } from "./config.js";
 
-export const state = { site: "ch", view: "home" };
+export const state = { site: "ch" };
 
 try {
   if (localStorage.getItem(SITE_STORAGE_KEY) === "ds") state.site = "ds";

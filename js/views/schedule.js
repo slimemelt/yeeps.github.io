@@ -30,8 +30,10 @@ export function renderScheduleRows() {
         `<div class="schedule-row"><time>${escapeHtml(show.time)}</time><h3>${escapeHtml(show.title)}</h3><p>${escapeHtml(show.desc || "")}</p></div>`
     )
     .join("");
-  $("home-rows").innerHTML = markup;
-  $("watch-rows").innerHTML = markup;
+  for (const id of ["home-rows", "watch-rows"]) {
+    const rows = $(id);
+    if (rows) rows.innerHTML = markup;
+  }
 }
 
 export function renderSchedulePage() {

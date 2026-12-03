@@ -3,6 +3,7 @@ import { SITES } from "../config.js";
 import { getContent } from "../content.js";
 import { state, siteName } from "../state.js";
 import { reveal } from "../reveal.js";
+import { setTitle } from "../site.js";
 
 const MARKUP = /(\*\*[^*]+\*\*|\[[^\]]+\]\(https?:\/\/[^\s)]+\))/;
 
@@ -61,6 +62,8 @@ function excerpt(post) {
   return plain.length > 240 ? `${plain.slice(0, 240).replace(/\s+\S*$/, "")}…` : plain;
 }
 
+const postLink = (post) => `/news/post/?id=${encodeURIComponent(post.id)}`;
+
 function cover(post) {
   const image = el("img", "post-cover");
   image.alt = "";
@@ -77,7 +80,7 @@ function head(post) {
   return header;
 }
 
-function renderList() {
+export function renderNewsList() {
   $("blog-intro").textContent = `Get news and more info on ${SITES[state.site].name}!`;
   const list = $("blog-list");
   const items = posts();
@@ -88,7 +91,7 @@ function renderList() {
   list.replaceChildren(
     ...items.map((post) => {
       const card = el("a", "post-card");
-      card.href = `/news/${post.id}`;
+      card.href = postLink(post);
       const excerptText = el("p", `post-excerpt${post.img ? " has-cover" : ""}`, excerpt(post));
       card.append(head(post), excerptText, ...(post.img ? [cover(post)] : []), el("span", "post-go", "Read more"));
       const item = el("li");
@@ -99,10 +102,10 @@ function renderList() {
   reveal([...list.children]);
 }
 
-function renderPost(id) {
+export function renderPost(id) {
   const body = $("post-body");
   const back = el("a", "post-back", "News");
-  back.href = "/news";
+  back.href = "/news/";
   const post = posts().find((candidate) => candidate.id === id);
   if (!post) {
     body.replaceChildren(back, el("p", "blog-empty", "We couldn’t find that post."));
@@ -113,14 +116,7 @@ function renderPost(id) {
   text.append(...formatBody(post.body));
   article.append(head(post), text, ...(post.img ? [cover(post)] : []));
   body.replaceChildren(back, article);
-  const title = `${post.title} - ${siteName()}`;
-  document.title = title;
-  $("page-title").textContent = title;
-}
-
-export function renderBlog() {
-  if (state.view === "blog") renderList();
-  if (state.view === "post") renderPost(decodeURIComponent(location.pathname.slice("/news/".length)));
+  setTitle(`${post.title} - ${siteName()}`);
 }
 
 export function renderHomeNews() {
@@ -130,7 +126,7 @@ export function renderHomeNews() {
   $("home-news-list").replaceChildren(
     ...items.map((post) => {
       const row = el("a", "news-row");
-      row.href = `/news/${post.id}`;
+      row.href = postLink(post);
       if (post.img) {
         const image = el("img");
         image.alt = "";

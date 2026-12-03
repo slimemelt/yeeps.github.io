@@ -4,12 +4,22 @@ Static site for yeeps.bloomnetworks.net: Channel / Don't Sleep, schedule, Watch 
 
 ## Layout
 
-- `index.html` - markup only, one `<section>` per view
-- `css/` - `base` (tokens, reset), `stage` (artboard scaling, view visibility), `layout` (positioned art, from the Figma export), one file per view
-- `js/` - ES modules: `router`, `menu`, `loader`, `content`, `store`, `views/*`, `admin/*` (lazy-loaded)
-- `pintoss/`, `terms/`, `privacy/`, `dmca/` - plain HTML pages; terms, privacy and DMCA are also loaded into the main page
+Every page is its own HTML file, so nothing from one page can show up on another:
+
+- `index.html` - home
+- `schedule/`, `watch/`, `fundings/`, `news/`, `news/post/` - one folder per page, each with an `index.html`
+- `dmca/`, `terms/`, `privacy/` - legal pages
+- `admin/` - the content editor
+- `pintoss/` - the Pin Toss game
+- `css/` - `base` (colours, reset), `stage` (artboard scaling), `layout` (positioned art, from the Figma export), then one file per page
+- `js/site.js` - shared setup every page runs: the Channel / Don't Sleep switch, the menu, the loader and the content
+- `js/pages/` - one small file per page that picks what to draw
+- `js/views/` - the drawing code (home, schedule, news, player, fundings)
+- `js/admin/` - the editor, only loaded on `/admin/`
 - `content/` - `channel.json`, `dont-sleep.json` (shows, schedule, text)
 - `assets/` - `img/` artwork, `pintoss/` game sounds
+
+The header, menu and footer are copied into each page. If you change one of them, change it in every `index.html`.
 
 ## Run locally
 
@@ -19,11 +29,11 @@ ES modules need http, not `file://`:
 
 ## Content and the admin
 
-`js/config.js` holds `API_BASE`. Empty: the admin at `#admin` needs no login and saves to localStorage (preview only). Set it to the deployed Worker URL (see `../worker`) for real login and shared saves.
+`js/config.js` holds `API_BASE`. Empty: the admin at `/admin/` needs no login and saves to localStorage (preview only). Set it to the deployed Worker URL (see `../worker`) for real login and shared saves.
 
 ## Short links
 
-Redirects such as `yeeps.bloomnetworks.net/discord` are managed in the admin (Redirects tab) and stored by the Worker. GitHub Pages serves `404.html` for any path that doesn't exist; it asks the Worker for the saved links and forwards the visitor, or shows "Page not found". The same `404.html` lives in the Bloom and Monarch repos.
+Redirects such as `yeeps.bloomnetworks.net/discord` are managed in the admin (Redirects tab) and stored by the Worker. GitHub Pages serves `404.html` for any path that doesn't exist. It sends old `/news/<post>` links to `/news/post/?id=<post>`, otherwise it asks the Worker for the saved links and forwards the visitor, or shows "Page not found". The same `404.html` lives in the Bloom and Monarch repos.
 
 ## Deploy (GitHub Pages)
 

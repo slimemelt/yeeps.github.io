@@ -17,14 +17,14 @@ let slideTimer = 0;
 
 function setBannerLink(link) {
   const isWeb = /^https?:\/\//i.test(link || "");
-  const isPage = /^#[\w/-]+$/.test(link || "");
+  const isPage = /^[#/][\w/-]*$/.test(link || "");
   if (!isWeb && !isPage) {
     bannerLink.removeAttribute("href");
     bannerLink.removeAttribute("target");
     bannerLink.removeAttribute("rel");
     return;
   }
-  bannerLink.href = link;
+  bannerLink.href = link.startsWith("#") ? `/${link.slice(1)}/` : link;
   if (isWeb) {
     bannerLink.target = "_blank";
     bannerLink.rel = "noopener";
@@ -110,7 +110,7 @@ function enableFeaturedNavigation() {
     if (startX === null) return;
     const dx = e.clientX - startX;
     startX = null;
-    if (Math.abs(dx) > SWIPE_PX && state.view === "home") stepFeatured(dx < 0 ? 1 : -1);
+    if (Math.abs(dx) > SWIPE_PX) stepFeatured(dx < 0 ? 1 : -1);
   });
   featuredCard.addEventListener("keydown", (e) => {
     if (e.key === "ArrowRight") stepFeatured(1);

@@ -2,6 +2,7 @@ import { $, asset } from "./dom.js";
 import { SITES } from "./config.js";
 import { state, rememberSite } from "./state.js";
 import { initMenu, setMenuOpen } from "./menu.js";
+import "./wip.js";
 
 const stage = $("stage");
 const toggle = $("site-toggle");

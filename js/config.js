@@ -4,33 +4,11 @@ export const HLSJS_URL = "https://cdnjs.cloudflare.com/ajax/libs/hls.js/1.5.17/h
 
 export const API_BASE = "https://api.bloomnetworks.net";
 
-const isLocalHost = ["localhost", "127.0.0.1"].includes(location.hostname);
-export const ADMIN_ENABLED = Boolean(API_BASE) || isLocalHost;
-
 export const REDIRECT_HOSTS = ["bloomnetworks.net", "yeeps.bloomnetworks.net", "monarch.bloomnetworks.net"];
 
 export const SITES = {
   ch: { key: "ch", name: "Yeeps Channel", file: "channel.json" },
   ds: { key: "ds", name: "Yeeps Don’t Sleep", file: "dont-sleep.json" },
-};
-
-export const ROUTES = {
-  "/dmca": "legal",
-  "/terms": "legal",
-  "/privacy": "legal",
-  "/schedule": "schedule",
-  "/watch": "watch",
-  "/fundings": "fund",
-  "/news": "blog",
-  "/admin": "admin",
-};
-
-export const VIEW_TITLES = {
-  schedule: "Schedule",
-  watch: "Watch",
-  fund: "Fundings",
-  blog: "News",
-  admin: "Admin",
 };
 
 export const MENU_UNDERLINE = {
