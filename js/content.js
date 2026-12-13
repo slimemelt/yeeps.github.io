@@ -13,7 +13,7 @@ async function fetchDefaults(site) {
 }
 
 function withDefaults(site, data) {
-  const merged = { banners: [], schedule: [], shows: [], posts: [], ...data };
+  const merged = { banners: [], schedule: [], shows: [], posts: [], lineup: defaults[site].lineup ?? [], ...data };
   merged.settings = { ...defaults[site].settings, ...(data.settings || {}) };
   return merged;
 }

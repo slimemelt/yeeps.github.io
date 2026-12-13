@@ -14,3 +14,6 @@
 .stage[data-site=ds] .legal-inline{color:#e3e3ff}
 .stage[data-site=ds] .legal-inline h2{margin:40px 0 12px;font:400 clamp(20px,calc(62*var(--u)),24px)/1.1 "Gasoek One",sans-serif;color:var(--yellow)}
 .stage[data-site=ds] .legal-inline a{color:#e3e3ff}
+.legal-inline .soon{display:inline-block;margin-left:6px;padding:1px 8px 2px;border-radius:8px;background:var(--pink);color:#fff;font-size:.7em;text-transform:uppercase;vertical-align:.1em}
+#lineup ul{columns:2;column-gap:32px}
+#lineup li{break-inside:avoid}

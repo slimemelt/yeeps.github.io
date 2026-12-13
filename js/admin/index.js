@@ -38,6 +38,7 @@ async function loadDraft() {
   } catch {}
   draft = clone({ ...getContent(site), ...(saved ?? {}) });
   draft.posts ??= [];
+  draft.lineup ??= [];
   dirty = false;
 }
 
@@ -165,6 +166,18 @@ const actions = {
     render();
   },
   "add-image": (button) => addImage(button),
+  "add-heading": () => {
+    draft.lineup.push({ type: "heading", text: "" });
+    markDirty();
+    render();
+  },
+  "add-name": (_, row) => {
+    let end = row ? Number(row.dataset.i) + 1 : draft.lineup.length;
+    while (row && end < draft.lineup.length && draft.lineup[end].type !== "heading") end++;
+    draft.lineup.splice(end, 0, { type: "name", name: "", upcoming: false });
+    markDirty();
+    render();
+  },
   "add-post": () => {
     draft.posts.unshift({ id: "", title: "", date: today(), img: "", summary: "", body: "", published: false });
     markDirty();
@@ -190,6 +203,7 @@ async function save() {
   const data = clone(draft);
   data.schedule = data.schedule.filter((entry) => entry.type !== "show" || entry.title || entry.time);
   data.posts = tidyPosts(data.posts ?? []);
+  data.lineup = (data.lineup ?? []).filter((entry) => entry.type === "heading" || entry.name.trim());
   try {
     await store.save(site, data);
   } catch (error) {

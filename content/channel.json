@@ -59,5 +59,424 @@
     "tz": "All times are Eastern Standard Time",
     "notes": "*mature audiences warning\n^contains flashing lights",
     "closing": "GOOD NIGHT, YEEPS CHANNEL!"
-  }
+  },
+  "lineup": [
+    {
+      "type": "heading",
+      "text": "YPCH Creator Lineup"
+    },
+    {
+      "type": "name",
+      "name": "ItzTeelzz",
+      "upcoming": false
+    },
+    {
+      "type": "name",
+      "name": "PancakeTheYeep",
+      "upcoming": false
+    },
+    {
+      "type": "name",
+      "name": "VinchVR",
+      "upcoming": false
+    },
+    {
+      "type": "name",
+      "name": "MilkNugget",
+      "upcoming": false
+    },
+    {
+      "type": "name",
+      "name": "GoldenTophatVR",
+      "upcoming": false
+    },
+    {
+      "type": "name",
+      "name": "Onion_yeep",
+      "upcoming": false
+    },
+    {
+      "type": "name",
+      "name": "TheRealTonyGaming",
+      "upcoming": false
+    },
+    {
+      "type": "name",
+      "name": "clumsyVR",
+      "upcoming": false
+    },
+    {
+      "type": "name",
+      "name": "thecabbagevr",
+      "upcoming": false
+    },
+    {
+      "type": "name",
+      "name": "broodyvr7217",
+      "upcoming": false
+    },
+    {
+      "type": "name",
+      "name": "DeaconTheGreat",
+      "upcoming": false
+    },
+    {
+      "type": "name",
+      "name": "BehIsReal",
+      "upcoming": false
+    },
+    {
+      "type": "name",
+      "name": "i_am_batttt's Gadget Games",
+      "upcoming": true
+    },
+    {
+      "type": "name",
+      "name": "Jacksolotl",
+      "upcoming": false
+    },
+    {
+      "type": "name",
+      "name": "CosmicVRonYT",
+      "upcoming": false
+    },
+    {
+      "type": "name",
+      "name": "Mr..pumpkin",
+      "upcoming": false
+    },
+    {
+      "type": "name",
+      "name": "Jackal070",
+      "upcoming": false
+    },
+    {
+      "type": "name",
+      "name": "astrodoesvr",
+      "upcoming": false
+    },
+    {
+      "type": "name",
+      "name": "Steve-TG",
+      "upcoming": false
+    },
+    {
+      "type": "name",
+      "name": "clumsyVR's 3 Yeeps Down and Untitled Yeeps Show",
+      "upcoming": false
+    },
+    {
+      "type": "name",
+      "name": "Novavrofficial",
+      "upcoming": false
+    },
+    {
+      "type": "name",
+      "name": "IsMyPcWorkin",
+      "upcoming": false
+    },
+    {
+      "type": "name",
+      "name": "ZAKxVR",
+      "upcoming": false
+    },
+    {
+      "type": "name",
+      "name": "BokoblingYT",
+      "upcoming": false
+    },
+    {
+      "type": "name",
+      "name": "ramzzyVR",
+      "upcoming": false
+    },
+    {
+      "type": "name",
+      "name": "tom_labs",
+      "upcoming": false
+    },
+    {
+      "type": "name",
+      "name": "piggymawiggy's Yeeps Object Show",
+      "upcoming": false
+    },
+    {
+      "type": "name",
+      "name": "Clueless.42",
+      "upcoming": false
+    },
+    {
+      "type": "name",
+      "name": "ItsJustFrost",
+      "upcoming": false
+    },
+    {
+      "type": "name",
+      "name": "IsMyPcWorkin's Scripted Reality",
+      "upcoming": false
+    },
+    {
+      "type": "name",
+      "name": "Hotdoggoose",
+      "upcoming": false
+    },
+    {
+      "type": "name",
+      "name": "EpicMonkie",
+      "upcoming": false
+    },
+    {
+      "type": "name",
+      "name": "ItzNotOdd",
+      "upcoming": false
+    },
+    {
+      "type": "name",
+      "name": "BlueberryPlaysVr_YEEPS",
+      "upcoming": false
+    },
+    {
+      "type": "name",
+      "name": "Mr.R3D1",
+      "upcoming": false
+    },
+    {
+      "type": "name",
+      "name": "ConTheYeep",
+      "upcoming": false
+    },
+    {
+      "type": "name",
+      "name": "GAMERCJ-YEEPS",
+      "upcoming": false
+    },
+    {
+      "type": "name",
+      "name": "cube6464",
+      "upcoming": false
+    },
+    {
+      "type": "name",
+      "name": "BROPRODINO",
+      "upcoming": false
+    },
+    {
+      "type": "name",
+      "name": "Hyper_Space_VR",
+      "upcoming": false
+    },
+    {
+      "type": "name",
+      "name": "WytoVR",
+      "upcoming": false
+    },
+    {
+      "type": "name",
+      "name": "justkolt3",
+      "upcoming": false
+    },
+    {
+      "type": "name",
+      "name": "SavvaJavaVR",
+      "upcoming": false
+    },
+    {
+      "type": "name",
+      "name": "SpookMonk",
+      "upcoming": false
+    },
+    {
+      "type": "name",
+      "name": "Monke Madness",
+      "upcoming": true
+    },
+    {
+      "type": "name",
+      "name": "AbsolutMouse",
+      "upcoming": false
+    },
+    {
+      "type": "name",
+      "name": "turtletreeofficial",
+      "upcoming": false
+    },
+    {
+      "type": "name",
+      "name": "Grosser25",
+      "upcoming": false
+    },
+    {
+      "type": "name",
+      "name": "Cheeze2463",
+      "upcoming": false
+    },
+    {
+      "type": "name",
+      "name": "Metayeepsfilms",
+      "upcoming": false
+    },
+    {
+      "type": "name",
+      "name": "Pixel_Yeeper",
+      "upcoming": false
+    },
+    {
+      "type": "name",
+      "name": "HarringtonPear",
+      "upcoming": false
+    },
+    {
+      "type": "name",
+      "name": "Clbclpr-VR",
+      "upcoming": false
+    },
+    {
+      "type": "name",
+      "name": "ShDwDolphin",
+      "upcoming": false
+    },
+    {
+      "type": "name",
+      "name": "BeanManVr12345",
+      "upcoming": false
+    },
+    {
+      "type": "name",
+      "name": "retoldinyeeps",
+      "upcoming": false
+    },
+    {
+      "type": "name",
+      "name": "Compinvr",
+      "upcoming": false
+    },
+    {
+      "type": "name",
+      "name": "Yeetingss",
+      "upcoming": false
+    },
+    {
+      "type": "name",
+      "name": "MRBONKBOIVR's Star Assassins",
+      "upcoming": false
+    },
+    {
+      "type": "name",
+      "name": "CKYeep",
+      "upcoming": false
+    },
+    {
+      "type": "heading",
+      "text": "Yeeps Channel Originals"
+    },
+    {
+      "type": "name",
+      "name": "Jester_Cooden's Yeeps Horror Series",
+      "upcoming": false
+    },
+    {
+      "type": "name",
+      "name": "Metayeepsfilms's Maxwell and Friends",
+      "upcoming": false
+    },
+    {
+      "type": "name",
+      "name": "Yeep Theory",
+      "upcoming": true
+    },
+    {
+      "type": "name",
+      "name": "EpicMonkie's Clueless Yeeps",
+      "upcoming": false
+    },
+    {
+      "type": "name",
+      "name": "ItsE-VR's 10 Floors Down",
+      "upcoming": false
+    },
+    {
+      "type": "name",
+      "name": "How to Yeeps 2.0",
+      "upcoming": true
+    },
+    {
+      "type": "name",
+      "name": "Yeep Z",
+      "upcoming": false
+    },
+    {
+      "type": "name",
+      "name": "YeepToons",
+      "upcoming": true
+    },
+    {
+      "type": "name",
+      "name": "IgnoranTako's Yeeps of Gravity",
+      "upcoming": false
+    },
+    {
+      "type": "name",
+      "name": "WilledStorm's Battle for Yeep Captial",
+      "upcoming": false
+    },
+    {
+      "type": "name",
+      "name": "RockyTheGoober's Rascal Yeeps",
+      "upcoming": true
+    },
+    {
+      "type": "name",
+      "name": "Voice_vr_1's Battle for Yeep Block",
+      "upcoming": false
+    },
+    {
+      "type": "heading",
+      "text": "<yds> All Nighters"
+    },
+    {
+      "type": "name",
+      "name": "AussieLeash",
+      "upcoming": false
+    },
+    {
+      "type": "name",
+      "name": "CheddarStellar",
+      "upcoming": false
+    },
+    {
+      "type": "name",
+      "name": "Ch3zBorgr",
+      "upcoming": false
+    },
+    {
+      "type": "name",
+      "name": "TheAstroNomical",
+      "upcoming": false
+    },
+    {
+      "type": "name",
+      "name": "WilledStorm",
+      "upcoming": false
+    },
+    {
+      "type": "name",
+      "name": "IgnoranTako",
+      "upcoming": false
+    },
+    {
+      "type": "name",
+      "name": "DannyDaYeeper",
+      "upcoming": false
+    },
+    {
+      "type": "name",
+      "name": "Sam_YT-xD",
+      "upcoming": false
+    },
+    {
+      "type": "name",
+      "name": "FroggyYeepsHideandSeek",
+      "upcoming": false
+    }
+  ]
 }

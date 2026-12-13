@@ -77,6 +77,27 @@ function showsTab(draft) {
   </div>`;
 }
 
+function lineupEntry(entry, i) {
+  const fields =
+    entry.type === "heading"
+      ? `<label class="wide">Section heading<input type="text" data-f="text" value="${e(entry.text)}"></label>
+         <div class="wide"><button class="btn" data-act="add-name">+ Name in this section</button></div>`
+      : `<label class="wide">Name<input type="text" data-f="name" value="${e(entry.name)}" placeholder="Creator, or Creator’s Show"></label>
+         <span class="check wide"><input type="checkbox" data-f="upcoming" ${entry.upcoming ? "checked" : ""}> Upcoming</span>`;
+  return `<div class="item" data-k="lineup" data-i="${i}"><div class="fields">${fields}</div>${itemActions()}</div>`;
+}
+
+function lineupTab(draft) {
+  return `<div class="panel">
+    <p class="note">This is the list on the Lineup page, in this order. Each section heading starts a new list. Tick <b>Upcoming</b> for anything that hasn’t aired yet.</p>
+    ${draft.lineup.map(lineupEntry).join("") || '<p class="note">Nothing in the lineup yet.</p>'}
+    <p>
+      <button class="btn" data-act="add-heading">+ Section heading</button>
+      <button class="btn" data-act="add-name">+ Name at the end</button>
+    </p>
+  </div>`;
+}
+
 function postsTab(draft) {
   const items = draft.posts
     .map(
@@ -129,6 +150,7 @@ export const TABS = [
   ["banners", "Banners", bannersTab],
   ["schedule", "Schedule", scheduleTab],
   ["shows", "Featured shows", showsTab],
+  ["lineup", "Lineup", lineupTab],
   ["posts", "News", postsTab],
   ["text", "Page text", textTab],
   ["redirects", "Redirects", redirectsHtml],
