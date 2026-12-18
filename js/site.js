@@ -2,7 +2,6 @@ import { $, stage } from "./dom.js";
 import { SITES } from "./config.js";
 import { state, rememberSite, siteName } from "./state.js";
 import { loadContent, onContentChange } from "./content.js";
-import { initMenu, setMenuOpen, placeUnderline } from "./menu.js";
 import { whileLoading } from "./loader.js";
 import "./wip.js";
 
@@ -28,14 +27,11 @@ export async function startPage({ view, title = "", render = () => {}, onSwitch 
   toggle.addEventListener("click", () => {
     state.site = state.site === "ch" ? "ds" : "ch";
     rememberSite();
-    setMenuOpen(false);
     onSwitch();
     update();
   });
 
   onContentChange((site) => site === state.site && update());
-  initMenu();
-  placeUnderline(view);
   whileLoading(new Promise((done) => (document.readyState === "complete" ? done() : addEventListener("load", done))));
   await whileLoading(loadContent());
   update();

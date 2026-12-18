@@ -1,7 +1,6 @@
 import { $, asset } from "./dom.js";
 import { SITES } from "./config.js";
 import { state, rememberSite } from "./state.js";
-import { initMenu, setMenuOpen } from "./menu.js";
 import "./wip.js";
 
 const stage = $("stage");
@@ -23,11 +22,9 @@ function renderSite() {
 toggle.addEventListener("click", () => {
   state.site = dark ? "ch" : "ds";
   rememberSite();
-  setMenuOpen(false);
   renderSite();
 });
 
-initMenu();
 renderSite();
 
 const canvas = $("game");

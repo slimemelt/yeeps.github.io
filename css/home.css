@@ -67,7 +67,6 @@
 .news-row p,.footer-copyright{font-family:"Varela Round",sans-serif;font-weight:400}
 .header-rule{top:calc(177*var(--u))}
 
-#menu-button,#menu{display:none!important}
 .footer-social{left:8.75%;top:calc(328*var(--u));display:flex;align-items:center;gap:calc(14*var(--u))}
 .footer-social a{display:block;line-height:0}
 .site-toggle{left:79.57%}

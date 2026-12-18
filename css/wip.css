@@ -2,7 +2,7 @@
 html[data-site=ds]:has(.wip),html[data-site=ds]:has(.wip) body{background:#000!important;background-image:none!important}
 html[data-site=ds]:has(.wip) #background{display:none}
 .stage[data-site=ds]:has(.wip){aspect-ratio:auto!important;min-height:calc(1500*var(--u));background:#000}
-.stage[data-site=ds]:has(.wip)>:not(.header-home,.header-mark-ds,.header-rule,.home-tabs,.site-footer,.menu-panel,.menu-button,.site-toggle,.wip,#page-title){display:none!important}
+.stage[data-site=ds]:has(.wip)>:not(.header-home,.header-mark-ds,.header-rule,.home-tabs,.site-footer,.site-toggle,.wip,#page-title){display:none!important}
 .stage[data-site=ds]:has(.wip) .site-footer :is(.footer-scene-legal-ch,.footer-scene-legal-ds,.footer-dummy){display:none!important}
 .stage[data-site=ds]:has(.wip) .site-footer .footer-scene-ds{display:block!important}
 .stage[data-site=ds] .wip{display:block;position:relative;padding:calc(330*var(--u)) 8% calc(560*var(--u));text-align:center;color:#e3e3ff}

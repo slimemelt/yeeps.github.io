@@ -4,9 +4,9 @@ import { getContent } from "../content.js";
 
 const HOME_ROWS = 4;
 
-function todayEastern(short) {
+function todayEastern(month = "numeric") {
   try {
-    return new Date().toLocaleDateString("en-US", { timeZone: "America/New_York", month: short ? "short" : "numeric", day: "numeric" });
+    return new Date().toLocaleDateString("en-US", { timeZone: "America/New_York", month, day: "numeric" });
   } catch {
     return "";
   }
@@ -37,7 +37,7 @@ export function renderScheduleRows() {
 export function renderWatchSchedule() {
   const { schedule, settings } = getContent(state.site);
   const shows = schedule.filter((entry) => entry.type === "show");
-  $("watch-date").textContent = (settings.date || todayEastern(true)).trim().replace(/^\(|\)$/g, "");
+  $("watch-date").textContent = (settings.date || todayEastern("short")).trim().replace(/^\(|\)$/g, "");
   $("watch-tz").textContent = settings.tz;
   $("watch-rows").innerHTML = shows.length
     ? shows
