@@ -1,6 +1,8 @@
 import { startPage } from "../site.js";
-import { renderScheduleRows } from "../views/schedule.js";
+import { renderWatchSchedule } from "../views/schedule.js";
 import { ensurePlayer } from "../views/player.js";
+import { startViewerCount } from "../views/viewers.js";
 
 ensurePlayer();
-startPage({ view: "watch", title: "Watch", render: renderScheduleRows });
+startViewerCount();
+startPage({ view: "watch", title: "Watch", render: renderWatchSchedule });

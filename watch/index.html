@@ -26,11 +26,11 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gasoek+One&family=Varela+Round&family=Londrina+Solid:wght@300;400;900&display=swap">
 <link rel="stylesheet" href="css/base.css?v=202612021900">
 <link rel="stylesheet" href="css/stage.css?v=202612021900">
-<link rel="stylesheet" href="css/layout.css?v=202612021900">
-<link rel="stylesheet" href="css/home.css?v=202612021900">
+<link rel="stylesheet" href="css/layout.css?v=202612181700">
+<link rel="stylesheet" href="css/home.css?v=202612181700">
 <link rel="stylesheet" href="css/menu.css?v=202612021900">
 <link rel="stylesheet" href="css/motion.css?v=202612021900">
-<link rel="stylesheet" href="css/watch.css?v=202612021900">
+<link rel="stylesheet" href="css/watch.css?v=202612181715">
 <link rel="stylesheet" href="css/player.css?v=202612021900">
 <link rel="stylesheet" href="css/wip.css?v=202612022030">
 </head>
@@ -42,24 +42,30 @@
 </div></div>
 
 <main class="stage" id="stage" data-site="ch" data-view="watch">
-<img class="layer view-watch only-ch watch-bg" alt="" src="assets/img/watch-bg.svg">
+<img class="layer view-watch only-ch watch-bg" alt="" src="assets/img/watch-bg.svg?v=202612181730">
 <a href="/" aria-label="Yeeps Channel home" class="only-ch header-home"><img class="pin-orange" src="assets/img/pin-orange.webp" alt=""><img class="pin-green" src="assets/img/pin-green.webp" alt=""></a>
 <img class="art only-ds layer header-mark-ds" src="assets/img/header-mark-ds.webp" alt="">
 <div aria-hidden="true" class="header-rule"></div>
 <h1 class="visually-hidden" id="page-title">Watch - Yeeps Channel</h1>
 <nav class="home-tabs" aria-label="Pages"><a href="/">Home</a><a href="/about/">About</a><a href="/schedule/">Schedule</a><a href="/watch/" aria-current="page">Watch</a><a href="/news/">News</a></nav>
 <img class="art view-watch watch-title" src="assets/img/watch-title.webp" alt="Watch">
-<section class="player view-watch watch-player" id="player" aria-label="Live player">
+<section class="page view-watch watch-page" aria-label="Watch">
+<p class="viewers" id="viewers" hidden><span class="dot"></span><span id="viewer-count"></span></p>
+<div class="watch-main">
+<div class="player" id="player" aria-label="Live player">
 <video id="stream-video" controls playsinline preload="none"></video>
 <p class="player-error" id="player-error" role="status">the stream can’t load right now.</p>
+</div>
+<a class="watch-mist-banner" href="https://mistlive.tv/channels/yeeps" aria-label="Yeeps Channel is also on mist live"><img class="art" alt="Yeeps Channel is also on mist live" src="assets/img/watch-mist-banner.webp"></a>
+<section class="schedule-card watch-schedule" aria-label="Schedule">
+<header class="watch-schedule-head"><img class="art" src="assets/img/label-schedule.webp" alt="Schedule"><span id="watch-date"></span></header>
+<ol id="watch-rows"></ol>
+<p class="watch-tz" id="watch-tz"></p>
 </section>
-<section class="schedule-card view-watch watch-schedule-card" id="wp-schedule" aria-label="Schedule"><div id="watch-rows"></div></section>
-<div class="schedule-fade view-watch watch-schedule-fade"></div>
-<img class="art view-watch watch-schedule-label" src="assets/img/label-schedule.webp" alt="Schedule">
-<a class="view-watch watch-schedule-link" href="/schedule/" aria-label="View the full schedule"></a>
-<a class="view-watch watch-mist-banner" href="https://mistlive.tv/channels/yeeps" aria-label="Yeeps Channel is also on mist live"><img class="art fill-image" alt="Yeeps Channel is also on mist live" src="assets/img/watch-mist-banner.webp"></a>
-<p class="chat-text view-watch watch-chat-text">wanna chat with others?<br>join our <a href="https://bloomnetworks.net/discord">discord</a> here!</p>
-<a class="view-watch watch-discord" href="https://bloomnetworks.net/discord" aria-label="Join our Discord"><img class="art fill-image" alt="" src="assets/img/watch-discord.webp"></a>
+</div>
+<p class="chat-text">wanna chat with others?<br>join our <a href="https://bloomnetworks.net/discord">discord</a> here!</p>
+<a class="watch-discord" href="https://bloomnetworks.net/discord" aria-label="Join our Discord"><img class="art" alt="" src="assets/img/watch-discord.webp"></a>
+</section>
 <section class="wip" aria-label="Work in progress">
 <h2>WORK IN PROGRESS!</h2>
 <p>we’re currently working on this, be back soon!</p>
@@ -82,6 +88,6 @@
 <button id="site-toggle" aria-pressed="false" aria-label="Switch to Yeeps Don’t Sleep" class="site-toggle">
 <img class="only-ch" alt="" src="assets/img/toggle-channel.webp"><img class="only-ds" alt="" src="assets/img/toggle-dont-sleep.webp"></button>
 </main>
-<script type="module" src="js/pages/watch.js?v=202612021900"></script>
+<script type="module" src="js/pages/watch.js?v=202612181700"></script>
 </body>
 </html>

@@ -50,14 +50,6 @@
 
 .watch-bg{left:calc(-415.5*var(--u));top:calc(-445.1*var(--u));width:calc(1647.1*var(--u))}
 .watch-title{left:33.13%;top:calc(157.6*var(--u));width:34.19%;z-index:3}
-.watch-player{left:7.35%;top:calc(336*var(--u));width:85.2%;height:calc(507*var(--u))}
-.watch-schedule-card{left:7.74%;top:calc(880*var(--u));width:85.2%;height:calc(450*var(--u))}
-.watch-schedule-fade{left:8.02%;top:calc(883*var(--u));width:84.72%;height:calc(444*var(--u))}
-.watch-schedule-label{left:42.33%;top:calc(922*var(--u));width:13.37%;z-index:3}
-.watch-schedule-link{z-index:4;left:7.74%;top:calc(880*var(--u));width:85.2%;height:calc(450*var(--u))}
-.watch-mist-banner{left:7.79%;top:calc(1369.6*var(--u));width:85.84%;height:calc(219.6*var(--u))}
-.watch-chat-text{left:0;top:calc(1633*var(--u));width:100%}
-.watch-discord{left:16.33%;top:calc(1779*var(--u));width:67.33%;height:calc(137.5*var(--u))}
 
 .schedule-swoosh-ch{position:absolute;left:calc(-4.00*var(--t));top:calc(66.00*var(--t));width:calc(330.00*var(--t))}
 .schedule-swoosh-ds{position:absolute;left:calc(-6.00*var(--t));top:calc(82.00*var(--t));width:calc(332.00*var(--t))}

@@ -4,9 +4,9 @@ import { getContent } from "../content.js";
 
 const HOME_ROWS = 4;
 
-function todayEastern() {
+function todayEastern(short) {
   try {
-    return new Date().toLocaleDateString("en-US", { timeZone: "America/New_York", month: "numeric", day: "numeric" });
+    return new Date().toLocaleDateString("en-US", { timeZone: "America/New_York", month: short ? "short" : "numeric", day: "numeric" });
   } catch {
     return "";
   }
@@ -30,10 +30,23 @@ export function renderScheduleRows() {
         `<div class="schedule-row"><time>${escapeHtml(show.time)}</time><h3>${escapeHtml(show.title)}</h3><p>${escapeHtml(show.desc || "")}</p></div>`
     )
     .join("");
-  for (const id of ["home-rows", "watch-rows"]) {
-    const rows = $(id);
-    if (rows) rows.innerHTML = markup;
-  }
+  const rows = $("home-rows");
+  if (rows) rows.innerHTML = markup;
+}
+
+export function renderWatchSchedule() {
+  const { schedule, settings } = getContent(state.site);
+  const shows = schedule.filter((entry) => entry.type === "show");
+  $("watch-date").textContent = (settings.date || todayEastern(true)).trim().replace(/^\(|\)$/g, "");
+  $("watch-tz").textContent = settings.tz;
+  $("watch-rows").innerHTML = shows.length
+    ? shows
+        .map(
+          (show) =>
+            `<li><time>${escapeHtml(show.time)}</time><div><h3>${escapeHtml(show.title)}</h3>${show.desc ? `<p>${escapeHtml(show.desc)}</p>` : ""}</div></li>`
+        )
+        .join("")
+    : "<li><time></time><div><h3>Nothing scheduled yet</h3></div></li>";
 }
 
 export function renderSchedulePage() {

@@ -6,7 +6,7 @@
 .dots button{width:calc(13*var(--u));height:calc(13*var(--u));border-radius:50%;background:#fff;transition:width .25s}
 .dots button[aria-current="true"]{width:calc(31*var(--u));border-radius:calc(7*var(--u));background:var(--blue)}
 .schedule-card{background:var(--navy);border:calc(5.8*var(--u)) solid var(--yellow);border-radius:calc(30*var(--u));overflow:hidden}
-#home-rows,#watch-rows{color:#fff;padding:calc(66*var(--u)) calc(41*var(--u)) 0}
+#home-rows{color:#fff;padding:calc(66*var(--u)) calc(41*var(--u)) 0}
 .schedule-row{height:calc(97*var(--u))}
 .schedule-row time{display:block;font-size:calc(16*var(--u));line-height:1}
 .schedule-row h3 {
