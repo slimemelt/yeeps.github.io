@@ -18,7 +18,7 @@
 @keyframes viewers-pulse{50%{opacity:.3}}
 .watch-main{display:flex;flex-direction:column;gap:calc(40*var(--u))}
 .watch-main>*{position:relative}
-.watch-page .player{aspect-ratio:16/9;z-index:3}
+.watch-page .player{box-sizing:content-box;width:calc(100% - 12*var(--u));align-self:center;aspect-ratio:16/9;z-index:3}
 .watch-schedule{color:#fff;--line:calc(2*var(--u)) solid rgb(255 255 255/.18)}
 .watch-schedule-head{display:flex;align-items:center;justify-content:space-between;padding:calc(34*var(--u)) calc(41*var(--u)) calc(22*var(--u))}
 .watch-page .watch-schedule-head img.art{width:calc(140*var(--u))}
