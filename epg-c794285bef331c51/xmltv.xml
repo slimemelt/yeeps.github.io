@@ -148,41 +148,65 @@
     <title lang="en">LawmanVR</title>
     <desc lang="en">Creators Corner</desc>
     <category lang="en">Creator</category>
+    <rating system="Bloom">
+      <value>PG</value>
+    </rating>
   </programme>
   <programme start="20261226191500 -0500" stop="20261226193000 -0500" channel="yeeps">
     <title lang="en">Clueless.42</title>
     <desc lang="en">Creators Corner</desc>
     <category lang="en">Creator</category>
+    <rating system="Bloom">
+      <value>14</value>
+    </rating>
   </programme>
   <programme start="20261226193000 -0500" stop="20261226194500 -0500" channel="yeeps">
     <title lang="en">ItzNotOdd</title>
     <desc lang="en">Creators Corner</desc>
     <category lang="en">Creator</category>
+    <rating system="Bloom">
+      <value>PG</value>
+    </rating>
   </programme>
   <programme start="20261226194500 -0500" stop="20261226200000 -0500" channel="yeeps">
     <title lang="en">BROPRODINO</title>
     <desc lang="en">Creators Corner</desc>
     <category lang="en">Creator</category>
+    <rating system="Bloom">
+      <value>PG</value>
+    </rating>
   </programme>
   <programme start="20261226200000 -0500" stop="20261226201500 -0500" channel="yeeps">
     <title lang="en">Hyper_Space_VR</title>
     <desc lang="en">Creators Corner</desc>
     <category lang="en">Creator</category>
+    <rating system="Bloom">
+      <value>PG</value>
+    </rating>
   </programme>
   <programme start="20261226201500 -0500" stop="20261226203000 -0500" channel="yeeps">
     <title lang="en">WytoVR</title>
     <desc lang="en">Creators Corner</desc>
     <category lang="en">Creator</category>
+    <rating system="Bloom">
+      <value>14</value>
+    </rating>
   </programme>
   <programme start="20261226203000 -0500" stop="20261226204500 -0500" channel="yeeps">
     <title lang="en">HarringtonPear</title>
     <desc lang="en">Creators Corner</desc>
     <category lang="en">Creator</category>
+    <rating system="Bloom">
+      <value>PG</value>
+    </rating>
   </programme>
   <programme start="20261226204500 -0500" stop="20261226210000 -0500" channel="yeeps">
     <title lang="en">CKYeep</title>
     <desc lang="en">Creators Corner</desc>
     <category lang="en">Creator</category>
+    <rating system="Bloom">
+      <value>PG</value>
+    </rating>
   </programme>
   <programme start="20261226210000 -0500" stop="20261226213000 -0500" channel="yeeps">
     <title lang="en">Star Assassins</title>
