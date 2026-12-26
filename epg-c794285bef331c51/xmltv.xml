@@ -212,6 +212,9 @@
     <title lang="en">Star Assassins</title>
     <desc lang="en">Yeeps Don't Sleep</desc>
     <category lang="en">Show</category>
+    <rating system="Bloom">
+      <value>14</value>
+    </rating>
   </programme>
   <programme start="20261226213000 -0500" stop="20261226214500 -0500" channel="yeeps">
     <title lang="en">Lost</title>
@@ -220,16 +223,25 @@
       <producer>BeanieCC</producer>
     </credits>
     <category lang="en">Show</category>
+    <rating system="Bloom">
+      <value>RMA</value>
+    </rating>
   </programme>
   <programme start="20261226214500 -0500" stop="20261226220000 -0500" channel="yeeps">
     <title lang="en">Ch3zBorgr</title>
     <desc lang="en">Yeeps Don't Sleep</desc>
     <category lang="en">Creator</category>
+    <rating system="Bloom">
+      <value>PG</value>
+    </rating>
   </programme>
   <programme start="20261226220000 -0500" stop="20261226223000 -0500" channel="yeeps">
     <title lang="en">Yeep Z</title>
     <desc lang="en">Yeeps Don't Sleep</desc>
     <category lang="en">Show</category>
+    <rating system="Bloom">
+      <value>14</value>
+    </rating>
   </programme>
   <programme start="20261226223000 -0500" stop="20261226224500 -0500" channel="yeeps">
     <title lang="en">Loslassen</title>
@@ -238,6 +250,9 @@
       <producer>BeanieCC</producer>
     </credits>
     <category lang="en">Show</category>
+    <rating system="Bloom">
+      <value>RMA</value>
+    </rating>
   </programme>
   <programme start="20261226224500 -0500" stop="20261226230000 -0500" channel="yeeps">
     <title lang="en">Space-O-Matic</title>
@@ -246,20 +261,32 @@
       <producer>onion</producer>
     </credits>
     <category lang="en">Show</category>
+    <rating system="Bloom">
+      <value>14</value>
+    </rating>
   </programme>
   <programme start="20261226230000 -0500" stop="20261226233000 -0500" channel="yeeps">
     <title lang="en">10 Floors Down</title>
     <desc lang="en">Yeeps Don't Sleep</desc>
     <category lang="en">Show</category>
+    <rating system="Bloom">
+      <value>RMA</value>
+    </rating>
   </programme>
   <programme start="20261226233000 -0500" stop="20261226234500 -0500" channel="yeeps">
     <title lang="en">ItzFroggyYT</title>
     <desc lang="en">Yeeps Don't Sleep</desc>
     <category lang="en">Creator</category>
+    <rating system="Bloom">
+      <value>PG</value>
+    </rating>
   </programme>
-  <programme start="20261226234500 -0500" stop="20261227000000 -0500" channel="yeeps">
+  <programme start="20261226234500 -0500" stop="20261227001500 -0500" channel="yeeps">
     <title lang="en">I'm Afraid, This Is Real</title>
     <desc lang="en">Yeeps Don't Sleep</desc>
     <category lang="en">Show</category>
+    <rating system="Bloom">
+      <value>14</value>
+    </rating>
   </programme>
 </tv>
