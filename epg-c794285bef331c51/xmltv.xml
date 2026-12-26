@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE tv SYSTEM "xmltv.dtd">
+<tv generator-info-name="Yeeps Channel">
+  <channel id="yeeps">
+    <display-name>Yeeps Channel</display-name>
+    <url>https://yeeps.bloomnetworks.net</url>
+  </channel>
+  <programme start="20261226150000 -0500" stop="20261226151500 -0500" channel="yeeps">
+    <title lang="en">Maxwell and Friends</title>
+    <desc lang="en">A family going through crazy adventures!</desc>
+    <category lang="en">Show</category>
+    <category lang="en">Yeeps Channel Original</category>
+    <rating system="Bloom">
+      <value>GA</value>
+    </rating>
+  </programme>
+  <programme start="20261226151500 -0500" stop="20261226153000 -0500" channel="yeeps">
+    <title lang="en">Battle for Yeep Capital</title>
+    <category lang="en">Show</category>
+    <category lang="en">Yeeps Channel Original</category>
+    <rating system="Bloom">
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20261226153000 -0500" stop="20261226154500 -0500" channel="yeeps">
+    <title lang="en">Yeeper Drones</title>
+    <category lang="en">Show</category>
+    <rating system="Bloom">
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20261226154500 -0500" stop="20261226160000 -0500" channel="yeeps">
+    <title lang="en">After Closing</title>
+    <desc lang="en">A group of Yeeps try to run a restaurant full of chaos and comedy!</desc>
+    <category lang="en">Show</category>
+    <category lang="en">Yeeps Channel Original</category>
+    <rating system="Bloom">
+      <value>14</value>
+    </rating>
+  </programme>
+  <programme start="20261226160000 -0500" stop="20261226161500 -0500" channel="yeeps">
+    <title lang="en">Scripted Reality</title>
+    <credits>
+      <producer>IsMyPcWorkin</producer>
+    </credits>
+    <category lang="en">Show</category>
+    <rating system="Bloom">
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20261226161500 -0500" stop="20261226163000 -0500" channel="yeeps">
+    <title lang="en">3 Yeeps Down</title>
+    <credits>
+      <producer>Clumsy</producer>
+    </credits>
+    <category lang="en">Show</category>
+    <rating system="Bloom">
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20261226163000 -0500" stop="20261226164500 -0500" channel="yeeps">
+    <title lang="en">Yeeps Object Show</title>
+    <desc lang="en">Animated series about a gadget game show!</desc>
+    <category lang="en">Show</category>
+    <rating system="Bloom">
+      <value>14</value>
+    </rating>
+  </programme>
+  <programme start="20261226164500 -0500" stop="20261226170000 -0500" channel="yeeps">
+    <title lang="en">Untitled Yeep Show</title>
+    <credits>
+      <producer>Clumsy</producer>
+    </credits>
+    <category lang="en">Show</category>
+    <rating system="Bloom">
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20261226170000 -0500" stop="20261226171500 -0500" channel="yeeps">
+    <title lang="en">Battle for the Yeep Block</title>
+    <desc lang="en">20 contestants compete in totally awesome challenges for the Yeep Block!</desc>
+    <category lang="en">Show</category>
+    <category lang="en">Yeeps Channel Original</category>
+    <rating system="Bloom">
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20261226171500 -0500" stop="20261226173000 -0500" channel="yeeps">
+    <title lang="en">(retold in yeeps)</title>
+    <category lang="en">Show</category>
+    <rating system="Bloom">
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20261226173000 -0500" stop="20261226174500 -0500" channel="yeeps">
+    <title lang="en">Battle for Yeep Capital</title>
+    <category lang="en">Show</category>
+    <category lang="en">Yeeps Channel Original</category>
+    <previously-shown/>
+    <rating system="Bloom">
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20261226174500 -0500" stop="20261226180000 -0500" channel="yeeps">
+    <title lang="en">Scripted Reality</title>
+    <credits>
+      <producer>IsMyPcWorkin</producer>
+    </credits>
+    <category lang="en">Show</category>
+    <previously-shown/>
+    <rating system="Bloom">
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20261226180000 -0500" stop="20261226181500 -0500" channel="yeeps">
+    <title lang="en">Cheeze2463</title>
+    <desc lang="en">Creators Corner</desc>
+    <category lang="en">Creator</category>
+    <rating system="Bloom">
+      <value>14</value>
+    </rating>
+  </programme>
+  <programme start="20261226181500 -0500" stop="20261226183000 -0500" channel="yeeps">
+    <title lang="en">Jacksolotl</title>
+    <desc lang="en">Creators Corner</desc>
+    <category lang="en">Creator</category>
+    <rating system="Bloom">
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20261226183000 -0500" stop="20261226184500 -0500" channel="yeeps">
+    <title lang="en">CosmicVRonYT</title>
+    <desc lang="en">Creators Corner</desc>
+    <category lang="en">Creator</category>
+    <rating system="Bloom">
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20261226184500 -0500" stop="20261226190000 -0500" channel="yeeps">
+    <title lang="en">Mr..pumpkin</title>
+    <desc lang="en">Creators Corner</desc>
+    <category lang="en">Creator</category>
+    <rating system="Bloom">
+      <value>14</value>
+    </rating>
+  </programme>
+  <programme start="20261226190000 -0500" stop="20261226191500 -0500" channel="yeeps">
+    <title lang="en">LawmanVR</title>
+    <desc lang="en">Creators Corner</desc>
+    <category lang="en">Creator</category>
+  </programme>
+  <programme start="20261226191500 -0500" stop="20261226193000 -0500" channel="yeeps">
+    <title lang="en">Clueless.42</title>
+    <desc lang="en">Creators Corner</desc>
+    <category lang="en">Creator</category>
+  </programme>
+  <programme start="20261226193000 -0500" stop="20261226194500 -0500" channel="yeeps">
+    <title lang="en">ItzNotOdd</title>
+    <desc lang="en">Creators Corner</desc>
+    <category lang="en">Creator</category>
+  </programme>
+  <programme start="20261226194500 -0500" stop="20261226200000 -0500" channel="yeeps">
+    <title lang="en">BROPRODINO</title>
+    <desc lang="en">Creators Corner</desc>
+    <category lang="en">Creator</category>
+  </programme>
+  <programme start="20261226200000 -0500" stop="20261226201500 -0500" channel="yeeps">
+    <title lang="en">Hyper_Space_VR</title>
+    <desc lang="en">Creators Corner</desc>
+    <category lang="en">Creator</category>
+  </programme>
+  <programme start="20261226201500 -0500" stop="20261226203000 -0500" channel="yeeps">
+    <title lang="en">WytoVR</title>
+    <desc lang="en">Creators Corner</desc>
+    <category lang="en">Creator</category>
+  </programme>
+  <programme start="20261226203000 -0500" stop="20261226204500 -0500" channel="yeeps">
+    <title lang="en">HarringtonPear</title>
+    <desc lang="en">Creators Corner</desc>
+    <category lang="en">Creator</category>
+  </programme>
+  <programme start="20261226204500 -0500" stop="20261226210000 -0500" channel="yeeps">
+    <title lang="en">CKYeep</title>
+    <desc lang="en">Creators Corner</desc>
+    <category lang="en">Creator</category>
+  </programme>
+  <programme start="20261226210000 -0500" stop="20261226213000 -0500" channel="yeeps">
+    <title lang="en">Star Assassins</title>
+    <desc lang="en">Yeeps Don't Sleep</desc>
+    <category lang="en">Show</category>
+  </programme>
+  <programme start="20261226213000 -0500" stop="20261226214500 -0500" channel="yeeps">
+    <title lang="en">Lost</title>
+    <desc lang="en">Yeeps Don't Sleep</desc>
+    <credits>
+      <producer>BeanieCC</producer>
+    </credits>
+    <category lang="en">Show</category>
+  </programme>
+  <programme start="20261226214500 -0500" stop="20261226220000 -0500" channel="yeeps">
+    <title lang="en">Ch3zBorgr</title>
+    <desc lang="en">Yeeps Don't Sleep</desc>
+    <category lang="en">Creator</category>
+  </programme>
+  <programme start="20261226220000 -0500" stop="20261226223000 -0500" channel="yeeps">
+    <title lang="en">Yeep Z</title>
+    <desc lang="en">Yeeps Don't Sleep</desc>
+    <category lang="en">Show</category>
+  </programme>
+  <programme start="20261226223000 -0500" stop="20261226224500 -0500" channel="yeeps">
+    <title lang="en">Loslassen</title>
+    <desc lang="en">Yeeps Don't Sleep</desc>
+    <credits>
+      <producer>BeanieCC</producer>
+    </credits>
+    <category lang="en">Show</category>
+  </programme>
+  <programme start="20261226224500 -0500" stop="20261226230000 -0500" channel="yeeps">
+    <title lang="en">Space-O-Matic</title>
+    <desc lang="en">Yeeps Don't Sleep</desc>
+    <credits>
+      <producer>onion</producer>
+    </credits>
+    <category lang="en">Show</category>
+  </programme>
+  <programme start="20261226230000 -0500" stop="20261226233000 -0500" channel="yeeps">
+    <title lang="en">10 Floors Down</title>
+    <desc lang="en">Yeeps Don't Sleep</desc>
+    <category lang="en">Show</category>
+  </programme>
+  <programme start="20261226233000 -0500" stop="20261226234500 -0500" channel="yeeps">
+    <title lang="en">ItzFroggyYT</title>
+    <desc lang="en">Yeeps Don't Sleep</desc>
+    <category lang="en">Creator</category>
+  </programme>
+  <programme start="20261226234500 -0500" stop="20261227000000 -0500" channel="yeeps">
+    <title lang="en">I'm Afraid, This Is Real</title>
+    <desc lang="en">Yeeps Don't Sleep</desc>
+    <category lang="en">Show</category>
+  </programme>
+</tv>
